@@ -379,7 +379,7 @@ Ext.define('CpsiMapview.controller.button.DigitizeButtonController', {
         );
 
         const baseStyle = layer.getStyle();
-        const inactiveColor = 'rgba(205, 135, 60, 0.85)';
+        const inactiveColor = me.getView().getInactiveGroupColor();
         const inactiveStyle = new ol.style.Style({
             stroke: new ol.style.Stroke({
                 color: inactiveColor,
