@@ -77,6 +77,12 @@ Ext.define('CpsiMapview.view.button.DigitizeButton', {
         drawLayerStyle: null,
 
         /**
+         * The colour used for features in groups other than the active group
+         * Only used when `groups` is true
+         */
+        inactiveGroupColor: 'rgba(205, 135, 60, 0.85)',
+
+        /**
          * The default style to use when features are selected
          * in the result layer
          */
